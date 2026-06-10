@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Título exibido na aba do navegador -->
+    <title>Página de Captura - Análise Gratuita</title>
+
+    <!-- Fonte Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset básico */
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        /* Seção principal */
+        .hero{
+            background:#0f172a;
+            color:#fff;
+            padding:80px 0;
+        }
+
+        .hero-content{
+            display:grid;
+            grid-template-columns:1fr 450px;
+            gap:40px;
+            align-items:center;
+        }
+
+        h1{
+            font-size:3rem;
+            margin-bottom:20px;
+        }
+
+        .beneficios{
+            margin-top:20px;
+        }
+
+        .beneficios li{
+            margin-bottom:10px;
+        }
+
+        /* Caixa do formulário */
+        .formulario{
+            background:#fff;
+            color:#333;
+            padding:30px;
+            border-radius:12px;
+        }
+
+        input{
+            width:100%;
+            padding:14px;
+            margin-bottom:12px;
+            border:1px solid #ddd;
+            border-radius:6px;
+        }
+
+        button{
+            width:100%;
+            padding:16px;
+            border:none;
+            background:#22c55e;
+            color:white;
+            font-weight:bold;
+            cursor:pointer;
+            border-radius:6px;
+        }
+
+        .secao{
+            padding:70px 0;
+        }
+
+        .titulo{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 3px 10px rgba(0,0,0,.08);
+        }
+
+        @media(max-width:900px){
+            .hero-content{
+                grid-template-columns:1fr;
+            }
+
+            h1{
+                font-size:2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO HERO / CAPTURA DE LEADS -->
+<!-- ===================================================== -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <!-- Texto principal -->
+            <div>
+                <h1>Sua Empresa Merece Mais Clientes Todos os Dias</h1>
+
+                <p>
+                    Receba uma análise gratuita da sua presença digital
+                    e descubra oportunidades para aumentar suas vendas.
+                </p>
+
+                <ul class="beneficios">
+                    <li>✅ Mais visibilidade no Google</li>
+                    <li>✅ Mais contatos pelo WhatsApp</li>
+                    <li>✅ Site profissional</li>
+                    <li>✅ Estratégia personalizada</li>
+                </ul>
+            </div>
+
+            <!-- Formulário de captura -->
+            <div class="formulario">
+
+                <h2>Solicite sua análise</h2>
+
+                <!-- Troque a action pela URL do seu sistema -->
+                <form action="#" method="post">
+
+                    <!-- Campo nome -->
+                    <input type="text" name="nome" placeholder="Seu Nome">
+
+                    <!-- Campo WhatsApp -->
+                    <input type="tel" name="telefone" placeholder="WhatsApp">
+
+                    <!-- Campo e-mail -->
+                    <input type="email" name="email" placeholder="Seu E-mail">
+
+                    <!-- Campo empresa -->
+                    <input type="text" name="empresa" placeholder="Nome da Empresa">
+
+                    <!-- Botão CTA -->
+                    <button type="submit">
+                        QUERO RECEBER MINHA ANÁLISE
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO PROBLEMAS -->
+<!-- ===================================================== -->
+<section class="secao">
+    <div class="container">
+
+        <div class="titulo">
+            <h2>Sua Empresa Está Perdendo Oportunidades?</h2>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Pouca Visibilidade</h3>
+                <p>Seus concorrentes aparecem primeiro nas pesquisas.</p>
+            </div>
+
+            <div class="card">
+                <h3>Poucos Leads</h3>
+                <p>Seu site não gera contatos suficientes.</p>
+            </div>
+
+            <div class="card">
+                <h3>Baixa Conversão</h3>
+                <p>Visitantes entram e saem sem comprar.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- SEÇÃO SERVIÇOS -->
+<!-- ===================================================== -->
+<section class="secao" style="background:#eef2f7;">
+
+    <div class="container">
+
+        <div class="titulo">
+            <h2>Como Podemos Ajudar</h2>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Criação de Sites</h3>
+            </div>
+
+            <div class="card">
+                <h3>Landing Pages</h3>
+            </div>
+
+            <div class="card">
+                <h3>Google Ads</h3>
+            </div>
+
+            <div class="card">
+                <h3>SEO</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- RODAPÉ -->
+<!-- ===================================================== -->
+<footer style="background:#0f172a;color:white;text-align:center;padding:30px;">
+    <p>© 2026 - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
